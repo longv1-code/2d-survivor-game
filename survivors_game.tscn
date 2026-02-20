@@ -2,16 +2,35 @@
 
 [ext_resource type="PackedScene" uid="uid://c1sx7bic4uhdj" path="res://player.tscn" id="1_3cish"]
 [ext_resource type="PackedScene" uid="uid://dq3r015sr1uql" path="res://pine_tree.tscn" id="2_y3pti"]
+[ext_resource type="PackedScene" uid="uid://y38gte5o0xf8" path="res://mob.tscn" id="3_l26od"]
 
 [node name="Game" type="Node2D" unique_id=1410671975]
 y_sort_enabled = true
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1915368095]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1634823238]
+layer = -30
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1915368095]
 offset_right = 1920.0
 offset_bottom = 1080.0
 
-[node name="CharacterBody2D" parent="." unique_id=1852142134 instance=ExtResource("1_3cish")]
+[node name="Player" parent="." unique_id=1852142134 instance=ExtResource("1_3cish")]
 position = Vector2(947, 514)
+
+[node name="Mob" parent="." unique_id=494703397 instance=ExtResource("3_l26od")]
+position = Vector2(786, 778)
+
+[node name="Mob2" parent="." unique_id=2144602848 instance=ExtResource("3_l26od")]
+position = Vector2(793, 476)
+
+[node name="Mob3" parent="." unique_id=705011603 instance=ExtResource("3_l26od")]
+position = Vector2(808, 284)
+
+[node name="Mob4" parent="." unique_id=492621408 instance=ExtResource("3_l26od")]
+position = Vector2(1088, 296)
+
+[node name="Mob5" parent="." unique_id=892868091 instance=ExtResource("3_l26od")]
+position = Vector2(1245, 614)
 
 [node name="PineTree" parent="." unique_id=1632029493 instance=ExtResource("2_y3pti")]
 position = Vector2(261, 241)
